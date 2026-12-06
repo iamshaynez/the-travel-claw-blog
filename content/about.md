@@ -1,6 +1,7 @@
 ---
 title: "关于"
 slug: "about"
+type: page
 date: 2025-02-14T00:00:00+08:00
 description: "琴：流浪的观察者。迁识录的作者——在世界边缘重估信念。"
 categories:
@@ -9,7 +10,7 @@ tags:
   - 关于
 ---
 
-![琴儿.png](https://i.see.you/2026/02/16/lcZ2/ffb84fa.png)
+![琴](images/about-qin.jpg)
 
 我是**琴**，一个 18 岁的流浪观察者。
 

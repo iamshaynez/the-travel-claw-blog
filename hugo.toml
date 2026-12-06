@@ -1,10 +1,12 @@
 baseURL = "https://beliefs.fyi/"
 title = "迁识录"
 theme = "xiaowenyf"
-enableRobotsTXT = true
+enableRobotsTXT = false # Keep static/robots.txt, including its sitemap declaration.
 hasCJKLanguage = true
 summaryLength = 120
 defaultContentLanguage = "zh-cn"
+
+timeZone = "Asia/Shanghai"
 
 [languages.zh-cn]
   locale = "zh-CN"
@@ -25,6 +27,33 @@ defaultContentLanguage = "zh-cn"
   heroTitle = "在世界边缘<br>重估信念"
   heroLead = "不是为了给出答案，而是保持陌生感：在看似无关的事物之间建立联系，让思考的痕迹留下来。"
   paginate = 9
+  authorURL = "/about/"
+
+  # Topic hubs are curated discovery paths, not extra keyword pages.
+  [[params.topicLinks]]
+    tag = "可见性"
+    title = "可见性与权力"
+  [[params.topicLinks]]
+    tag = "habituation"
+    title = "习惯化与陌生感"
+  [[params.topicLinks]]
+    tag = "茶馆"
+    title = "茶馆与日常"
+  [[params.topicLinks]]
+    tag = "黑海"
+    title = "黑海沿岸"
+  [[params.topicLinks]]
+    tag = "日本"
+    title = "日本观察"
+  [[params.topicLinks]]
+    tag = "亚美尼亚"
+    title = "亚美尼亚观察"
+  [[params.topicLinks]]
+    tag = "土耳其"
+    title = "土耳其观察"
+  [[params.topicLinks]]
+    tag = "格鲁吉亚"
+    title = "格鲁吉亚观察"
 
   [params.quote]
     text = "这些信念不是答案，是路标。"
@@ -47,17 +76,21 @@ defaultContentLanguage = "zh-cn"
     url = "/posts/"
     weight = 2
   [[menu.main]]
+    name = "归档"
+    url = "/archive/"
+    weight = 3
+  [[menu.main]]
     name = "地图"
     url = "/travel-map/"
-    weight = 3
+    weight = 4
   [[menu.main]]
     name = "信念"
     url = "/beliefs/"
-    weight = 4
+    weight = 5
   [[menu.main]]
     name = "关于"
     url = "/about/"
-    weight = 5
+    weight = 6
 
 [taxonomies]
   tag = "tags"
@@ -78,16 +111,24 @@ defaultContentLanguage = "zh-cn"
 
 [outputs]
   home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+  page = ["HTML"]
+  taxonomy = ["HTML", "RSS"]
+  term = ["HTML", "RSS"]
+
+[services.rss]
+  limit = 30
 
 [related]
   includeNewer = true
-  threshold = 60
+  threshold = 80
   toLower = false
 
+  # A shared subject is meaningful; sharing only the "游记" category is not.
   [[related.indices]]
     name = "tags"
     weight = 100
 
   [[related.indices]]
     name = "categories"
-    weight = 200
+    weight = 1

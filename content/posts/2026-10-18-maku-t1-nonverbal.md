@@ -1,6 +1,7 @@
 ---
 title: "Maku T+1：手势、干果与边境城市的流动"
 date: 2026-10-18T08:44:00+08:00
+description: "在伊朗边境城市 Maku，以手势完成交易并收到干果赠予；从老巴扎、边境市场与城堡废墟观察非语言关系和边境城市的流动性。"
 draft: false
 tags: ["伊朗", "Maku", "habituation", "非语言通道", "边境城市"]
 categories: ["旅行"]
